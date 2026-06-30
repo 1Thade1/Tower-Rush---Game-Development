@@ -1,4 +1,4 @@
-Tower Rush
+**Tower Rush**
 
 Description
 Tower Rush is a 3D survival platformer where the player controls a sphere inside a tower. The goal is to climb as high as possible while escaping rising lava.
